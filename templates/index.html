@@ -1,0 +1,123 @@
+{% extends "base.html" %}
+{% block content %}
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm sticky-top">
+  <div class="container">
+    <a class="navbar-brand fw-bold text-primary" href="#">GoIELTS</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link active" href="#">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="#features">Features</a></li>
+        <li class="nav-item"><a class="nav-link" href="#testimonials">Testimonials</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+      </ul>
+      <a href="#" class="btn btn-primary ms-3">Enroll Now</a>
+
+    </div>
+  </div>
+</nav>
+
+<!-- Hero Section -->
+<section class="hero d-flex align-items-center" style="height: 100vh;">
+  <div class="container d-flex justify-content-between align-items-center">
+    <div class="text-left">
+      <h1 class="display-4 fw-bold">Achieve Your Dream IELTS Score</h1>
+      <p class="lead">AI-powered feedback, speaking practice, and expert coaching.</p>
+      <a href="#" class="btn btn-lg btn-light mt-3">Get Started</a>
+    </div>
+
+    <div>
+      <img src="./static/degree.jpg" alt="Degree Image" style="max-height: 80vh;">
+    </div>
+  </div>
+</section>
+
+
+<!-- Features -->
+<section id="features" class="py-5">
+  <div class="container text-center">
+    <h1 class="fw-bold mb-4">Our Features</h1>
+    <div id="myCarousel" class="carousel slide" data-bs-ride="carousel " >
+      <div class="carousel-indicators">
+        <button type="button" data-bs-target="#myCarousel" data-bs-slide-to="0" class="" aria-label="Slide 1"></button>
+        <button type="button" data-bs-target="#myCarousel" data-bs-slide-to="1" aria-label="Slide 2" class="active" aria-current="true"></button>
+        <button type="button" data-bs-target="#myCarousel" data-bs-slide-to="2" aria-label="Slide 3" class=""></button>
+        <button type="button" data-bs-target="#myCarousel" data-bs-slide-to="3" aria-label="Slide 4" class=""></button>
+
+      </div>
+      <div class="carousel-inner">
+        <div class="carousel-item" >
+          <svg aria-hidden="true" class="bd-placeholder-img " height="100%" preserveAspectRatio="xMidYMid slice" width="100%" xmlns="http://www.w3.org/2000/svg"><rect width="100%" height="100%" fill="white"></rect></svg>
+          <div class="container ">
+            <img src="./static/Speaking Practice.png">
+          </div>
+        </div>
+        <div class="carousel-item active">
+          <svg aria-hidden="true" class="bd-placeholder-img " height="100%" preserveAspectRatio="xMidYMid slice" width="100%" xmlns="http://www.w3.org/2000/svg"><rect width="100%" height="100%" fill="white"></rect></svg>
+          <div class="container">
+            <img src="./static/MOCK TEST.png">
+          </div>
+        </div>
+        <div class="carousel-item">
+          <svg aria-hidden="true" class="bd-placeholder-img " height="100%" preserveAspectRatio="xMidYMid slice" width="100%" xmlns="http://www.w3.org/2000/svg"><rect width="100%" height="100%" fill="white"></rect></svg>
+          <div class="container">
+           <img src="./static/AI Band Scores.png">
+          </div>
+        </div>
+        <div class="carousel-item">
+          <svg aria-hidden="true" class="bd-placeholder-img " height="100%" preserveAspectRatio="xMidYMid slice" width="100%" xmlns="http://www.w3.org/2000/svg"><rect width="100%" height="100%" fill="white"></rect></svg>
+          <div class="container">
+            <img src="./static/Flexible.png">
+          </div>
+        </div>
+      </div>
+      <button class="carousel-control-prev" type="button" data-bs-target="#myCarousel" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Previous</span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#myCarousel" data-bs-slide="next">
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Next</span>
+      </button>
+    </div>
+  </div>
+</section>
+
+<!-- Testimonials -->
+<section id="testimonials" class="py-5 bg-light">
+  <div class="container text-center">
+    <h2 class="fw-bold mb-4">What Our Students Say</h2>
+    <div class="row g-4">
+      <div class="col-md-4">
+        <div class="p-4 shadow-sm bg-white rounded">
+          <p class="fst-italic">“The mock tests felt just like the real exam. Scored 7.5 overall!”</p>
+          <h6 class="fw-bold text-primary">Aditi Sharma</h6>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="p-4 shadow-sm bg-white rounded">
+          <p class="fst-italic">“Speaking practice boosted my confidence. Highly recommend!”</p>
+          <h6 class="fw-bold text-primary">Rahul Mehta</h6>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="p-4 shadow-sm bg-white rounded">
+          <p class="fst-italic">“AI feedback helped me improve fast. Got band 8!”</p>
+          <h6 class="fw-bold text-primary">Sara Khan</h6>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer id="contact" class="py-4 bg-primary text-white text-center">
+  <p>&copy; {{ 2025 }} GoIELTS Institute. All Rights Reserved.</p>
+  <p>Email: info@goielts.com | Phone: +91 98765 43210</p>
+</footer>
+
+{% endblock %}
